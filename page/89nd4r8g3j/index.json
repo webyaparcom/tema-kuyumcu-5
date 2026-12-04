@@ -1,0 +1,39 @@
+{
+  "id": "89nd4r8g3j",
+  "name": {
+    "tr": "Galeri",
+    "en": "Gallery",
+    "ar": "المعرض"
+  },
+  "description": {
+    "tr": "Yakın çekim büyüteçli mücevher galerisi (temsilî görseller).",
+    "en": "Close-up jewellery gallery with a loupe (representative images).",
+    "ar": "معرض مجوهرات بعدسة مكبرة (صور تمثيلية)."
+  },
+  "keyword": {
+    "tr": "mücevher galeri, pırlanta yakın çekim",
+    "en": "jewellery gallery, diamond close-up",
+    "ar": "معرض المجوهرات، الألماس عن قرب"
+  },
+  "path": "galeri",
+  "icon": "photo_library",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "3zkybm"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Galeri",
+    "en": "Gallery",
+    "ar": "المعرض"
+  },
+  "date": "2026-12-03T14:37:06.857Z",
+  "update": "2026-12-03T21:50:58.785Z"
+}

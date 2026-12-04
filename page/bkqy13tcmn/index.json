@@ -1,0 +1,40 @@
+{
+  "id": "bkqy13tcmn",
+  "name": {
+    "tr": "Koleksiyonlar",
+    "en": "Collections",
+    "ar": "المجموعات"
+  },
+  "description": {
+    "tr": "Beş taş yüzük, tektaş, 22 ayar gelin seti, Reşat altın ve madalyon: ayar, gram, taş ve işçilik bilgisiyle.",
+    "en": "Five-stone ring, solitaire, 22K bridal set, Resat coin and medallion with karat, weight, stone and labour details.",
+    "ar": "خاتم الخمسة أحجار والسوليتير وطقم العروس عيار 22 وليرة رشاد والميدالية مع العيار والوزن والحجر والمصنعية."
+  },
+  "keyword": {
+    "tr": "pırlanta yüzük, beştaş, tektaş, gelin seti, Reşat altın",
+    "en": "diamond ring, five-stone, solitaire, bridal set, Resat coin",
+    "ar": "خاتم ألماس، خمسة أحجار، سوليتير، طقم عروس، ليرة رشاد"
+  },
+  "path": "koleksiyonlar",
+  "icon": "auto_awesome",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "yvft3m",
+      "v6h3ii"
+    ],
+    "footer": []
+  },
+  "index": 1,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Koleksiyonlar",
+    "en": "Collections",
+    "ar": "المجموعات"
+  },
+  "date": "2026-12-03T14:37:06.834Z",
+  "update": "2026-12-03T21:50:58.778Z"
+}

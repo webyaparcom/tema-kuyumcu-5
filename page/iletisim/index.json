@@ -1,0 +1,46 @@
+{
+  "name": {
+    "tr": "İletişim",
+    "en": "Contact",
+    "ar": "اتصل بنا"
+  },
+  "status": "play",
+  "category": "",
+  "id": "iletisim",
+  "url": "",
+  "path": "iletisim",
+  "index": 5,
+  "icon": "call",
+  "desing": {
+    "header": [],
+    "body": [
+      "vahosm"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Nişantaşı salonunun adresi, randevu hattı ve çalışma saatleri.",
+    "en": "Address, appointment line and opening hours of the Nisantasi salon.",
+    "ar": "عنوان صالون نيشانتاشي وخط المواعيد وساعات العمل."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "İletişim",
+    "en": "Contact",
+    "ar": "اتصل بنا"
+  },
+  "keyword": {
+    "tr": "iletişim, Nişantaşı kuyumcu, randevu",
+    "en": "contact, Nisantasi jeweller, appointment",
+    "ar": "اتصال، صائغ نيشانتاشي، موعد"
+  },
+  "text": {},
+  "update": "2026-12-03T21:50:58.792Z",
+  "date": "2026-10-30"
+}

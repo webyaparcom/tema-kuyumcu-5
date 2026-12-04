@@ -2270,9 +2270,9 @@
             "ar": "عناية مدى الحياة"
           },
           "metin": {
-            "tr": "Yıllık temizlik, tırnak kontrolü ve parlatma; Maison Elif parçalarına ücretsiz.",
-            "en": "Annual cleaning, prong check and polishing; free for Maison Elif pieces.",
-            "ar": "تنظيف سنوي وفحص المخالب وتلميع؛ مجانًا لقطع Maison Elif."
+            "tr": "Yıllık temizlik, tırnak kontrolü ve parlatma; Cevdet Mücevherat parçalarına ücretsiz.",
+            "en": "Annual cleaning, prong check and polishing; free for Cevdet Mücevherat pieces.",
+            "ar": "تنظيف سنوي وفحص المخالب وتلميع؛ مجانًا لقطع Cevdet Mücevherat."
           },
           "url": "randevu"
         }
@@ -2452,9 +2452,9 @@
           "ikon": "auto_awesome",
           "img": "kuyumcu-urun-kolye-2.webp",
           "metin": {
-            "tr": "Yıllık temizlik, tırnak kontrolü ve parlatma; Maison Elif parçalarına ücretsiz.",
-            "en": "Annual cleaning, prong check and polishing; free for Maison Elif pieces.",
-            "ar": "تنظيف سنوي وفحص المخالب وتلميع؛ مجانًا لقطع Maison Elif."
+            "tr": "Yıllık temizlik, tırnak kontrolü ve parlatma; Cevdet Mücevherat parçalarına ücretsiz.",
+            "en": "Annual cleaning, prong check and polishing; free for Cevdet Mücevherat pieces.",
+            "ar": "تنظيف سنوي وفحص المخالب وتلميع؛ مجانًا لقطع Cevdet Mücevherat."
           }
         }
       ],
@@ -2725,9 +2725,9 @@
         "haritaUrl": "",
         "haritaGomme": "",
         "waMesaj": {
-          "tr": "Merhaba, Maison Elif özel salonu için randevu almak istiyorum.",
-          "en": "Hello, I would like to book a visit to the Maison Elif private salon.",
-          "ar": "مرحبًا، أودّ حجز موعد في صالون Maison Elif الخاص."
+          "tr": "Merhaba, Cevdet Mücevherat özel salonu için randevu almak istiyorum.",
+          "en": "Hello, I would like to book a visit to the Cevdet Mücevherat private salon.",
+          "ar": "مرحبًا، أودّ حجز موعد في صالون Cevdet Mücevherat الخاص."
         },
         "bg": "#0E0C0A",
         "text": "#F2EADB",
@@ -2828,9 +2828,9 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Maison Elif: 1994'ten beri Nişantaşı'nda sınırlı üretim yüksek mücevher ve ısmarlama tasarım; yalnız randevuyla. Demo site: maison, koleksiyon ve ürünler kurgusaldır; görseller temsilîdir.",
-          "en": "Maison Elif: limited high jewellery and bespoke design in Nisantasi since 1994; by appointment only. Demo site: the maison, collection and products are fictional; images are representative.",
-          "ar": "Maison Elif: مجوهرات راقية بإنتاج محدود وتصميم حسب الطلب في نيشانتاشي منذ 1994؛ بموعد مسبق فقط. موقع تجريبي: الدار والمجموعة والمنتجات افتراضية، والصور تمثيلية."
+          "tr": "Cevdet Mücevherat: 1994'ten beri Nişantaşı'nda sınırlı üretim yüksek mücevher ve ısmarlama tasarım; yalnız randevuyla. Demo site: maison, koleksiyon ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Cevdet Mücevherat: limited high jewellery and bespoke design in Nisantasi since 1994; by appointment only. Demo site: the maison, collection and products are fictional; images are representative.",
+          "ar": "Cevdet Mücevherat: مجوهرات راقية بإنتاج محدود وتصميم حسب الطلب في نيشانتاشي منذ 1994؛ بموعد مسبق فقط. موقع تجريبي: الدار والمجموعة والمنتجات افتراضية، والصور تمثيلية."
         },
         "tel": "+90 212 555 72 72",
         "eposta": "salon@maisonelif.example",

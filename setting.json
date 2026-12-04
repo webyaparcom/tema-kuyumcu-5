@@ -2,9 +2,9 @@
   "order": false,
   "user": false,
   "description": {
-    "tr": "Maison Elif: İstanbul Nişantaşı'nda sınırlı üretim yüksek mücevher, ısmarlama tasarım ve sertifikalı pırlanta; özel salon yalnız randevuyla. Demo site, içerik kurgusaldır.",
-    "en": "Maison Elif: limited high jewellery, bespoke design and certified diamonds in Nisantasi, Istanbul; private salon by appointment only. Demo site, fictional content.",
-    "ar": "Maison Elif: مجوهرات راقية بإنتاج محدود وتصميم حسب الطلب وألماس معتمد في نيشانتاشي بإسطنبول؛ صالون خاص بموعد مسبق فقط. موقع تجريبي ومحتوى افتراضي."
+    "tr": "Cevdet Mücevherat: İstanbul Nişantaşı'nda sınırlı üretim yüksek mücevher, ısmarlama tasarım ve sertifikalı pırlanta; özel salon yalnız randevuyla. Demo site, içerik kurgusaldır.",
+    "en": "Cevdet Mücevherat: limited high jewellery, bespoke design and certified diamonds in Nisantasi, Istanbul; private salon by appointment only. Demo site, fictional content.",
+    "ar": "Cevdet Mücevherat: مجوهرات راقية بإنتاج محدود وتصميم حسب الطلب وألماس معتمد في نيشانتاشي بإسطنبول؛ صالون خاص بموعد مسبق فقط. موقع تجريبي ومحتوى افتراضي."
   },
   "keyword": {
     "tr": "yüksek mücevher, Nişantaşı kuyumcu, pırlanta, ısmarlama mücevher, kuyumcu randevu",
@@ -12,7 +12,7 @@
     "ar": "مجوهرات راقية، صائغ نيشانتاشي، ألماس، مجوهرات حسب الطلب، موعد صائغ"
   },
   "category": "Kurumsal",
-  "name": "Maison Elif",
+  "name": "Cevdet Mücevherat",
   "domain": "kuyumcu-5.webyapar.com",
   "langs": {
     "tr": true,

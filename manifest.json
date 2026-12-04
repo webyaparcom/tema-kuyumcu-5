@@ -1,7 +1,7 @@
 {
-  "name": "Maison Elif",
-  "short_name": "Maison Elif",
-  "description": "Maison Elif: İstanbul Nişantaşı'nda sınırlı üretim yüksek mücevher, ısmarlama tasarım ve sertifikalı pırlanta; özel salon yalnız randevuyla. Demo site, içerik kurgusaldır.",
+  "name": "Cevdet Mücevherat",
+  "short_name": "Cevdet Mücev",
+  "description": "Cevdet Mücevherat: İstanbul Nişantaşı'nda sınırlı üretim yüksek mücevher, ısmarlama tasarım ve sertifikalı pırlanta; özel salon yalnız randevuyla. Demo site, içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

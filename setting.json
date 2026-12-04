@@ -1,0 +1,63 @@
+{
+  "order": false,
+  "user": false,
+  "description": {
+    "tr": "Maison Elif: İstanbul Nişantaşı'nda sınırlı üretim yüksek mücevher, ısmarlama tasarım ve sertifikalı pırlanta; özel salon yalnız randevuyla. Demo site, içerik kurgusaldır.",
+    "en": "Maison Elif: limited high jewellery, bespoke design and certified diamonds in Nisantasi, Istanbul; private salon by appointment only. Demo site, fictional content.",
+    "ar": "Maison Elif: مجوهرات راقية بإنتاج محدود وتصميم حسب الطلب وألماس معتمد في نيشانتاشي بإسطنبول؛ صالون خاص بموعد مسبق فقط. موقع تجريبي ومحتوى افتراضي."
+  },
+  "keyword": {
+    "tr": "yüksek mücevher, Nişantaşı kuyumcu, pırlanta, ısmarlama mücevher, kuyumcu randevu",
+    "en": "high jewellery, Nisantasi jeweller, diamonds, bespoke jewellery, jeweller appointment",
+    "ar": "مجوهرات راقية، صائغ نيشانتاشي، ألماس، مجوهرات حسب الطلب، موعد صائغ"
+  },
+  "category": "Kurumsal",
+  "name": "Maison Elif",
+  "domain": "kuyumcu-5.webyapar.com",
+  "langs": {
+    "tr": true,
+    "en": true,
+    "ar": true,
+    "de": false,
+    "ru": false,
+    "es": false,
+    "fr": false,
+    "it": false,
+    "ja": false,
+    "zh": false,
+    "ko": false,
+    "pt": false
+  },
+  "logo": "logo.png",
+  "multi": false,
+  "publishMode": "static",
+  "font": {
+    "heading": "cormorant-garamond",
+    "body": "poppins",
+    "ar": {
+      "heading": "rubik",
+      "body": "rubik"
+    }
+  },
+  "colorScheme": "auto",
+  "theme_color": "#D4AF37",
+  "seo": {
+    "noindex": true
+  },
+  "cssTokens": {
+    "--mx-radius-sm": "0px",
+    "--mx-radius-md": "0px",
+    "--mx-radius-lg": "2px",
+    "--mx-radius-xl": "2px"
+  },
+  "icon": "icon.png",
+  "phone": "+90 212 555 72 72",
+  "email": "salon@maisonelif.example",
+  "address": {
+    "tr": "Abdi İpekçi Caddesi No: 41, Nişantaşı, Şişli / İstanbul (kurgusal adres)",
+    "en": "41 Abdi Ipekci Avenue, Nisantasi, Sisli / Istanbul (fictional address)",
+    "ar": "شارع عبدي إبكجي رقم 41، نيشانتاشي، شيشلي / إسطنبول (عنوان افتراضي)"
+  },
+  "city": "İstanbul",
+  "country": "TR"
+}

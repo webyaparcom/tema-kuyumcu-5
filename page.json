@@ -1,0 +1,162 @@
+{
+  "data": [
+    {
+      "name": {
+        "tr": "Maison",
+        "en": "Maison",
+        "ar": "الدار"
+      },
+      "status": "play",
+      "id": "hakkimizda",
+      "path": "hakkimizda",
+      "category": "",
+      "url": "",
+      "index": 0,
+      "icon": "diamond",
+      "desing": {
+        "header": [],
+        "body": [
+          "v6h3ii",
+          "lxuw99"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Maison Elif: Nişantaşı'nda sınırlı üretim yüksek mücevher atölyesi ve «Gece Işığı» koleksiyonunun hikâyesi (kurgusal).",
+        "en": "Maison Elif: a limited high-jewellery atelier in Nisantasi and the story of the Nocturne collection (fictional).",
+        "ar": "Maison Elif: مشغل مجوهرات راقية بإنتاج محدود في نيشانتاشي وقصة مجموعة ضوء الليل (افتراضي)."
+      }
+    },
+    {
+      "id": "bkqy13tcmn",
+      "name": {
+        "tr": "Koleksiyonlar",
+        "en": "Collections",
+        "ar": "المجموعات"
+      },
+      "description": {
+        "tr": "Beş taş yüzük, tektaş, 22 ayar gelin seti, Reşat altın ve madalyon: ayar, gram, taş ve işçilik bilgisiyle.",
+        "en": "Five-stone ring, solitaire, 22K bridal set, Resat coin and medallion with karat, weight, stone and labour details.",
+        "ar": "خاتم الخمسة أحجار والسوليتير وطقم العروس عيار 22 وليرة رشاد والميدالية مع العيار والوزن والحجر والمصنعية."
+      },
+      "path": "koleksiyonlar",
+      "icon": "auto_awesome",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "yvft3m",
+          "v6h3ii"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "m4y334cn04",
+      "name": {
+        "tr": "Özel Hizmetler",
+        "en": "Bespoke Services",
+        "ar": "خدمات حصرية"
+      },
+      "description": {
+        "tr": "Özel salonda birebir sunum, ısmarlama tasarım, pırlanta seçim danışmanlığı ve ömür boyu bakım.",
+        "en": "Private salon presentation, bespoke design, diamond selection advice and lifetime care.",
+        "ar": "عرض خاص في الصالون وتصميم حسب الطلب واستشارة اختيار الألماس وعناية مدى الحياة."
+      },
+      "path": "hizmetler",
+      "icon": "room_service",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "z8jysv",
+          "sm1i5l"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "89nd4r8g3j",
+      "name": {
+        "tr": "Galeri",
+        "en": "Gallery",
+        "ar": "المعرض"
+      },
+      "description": {
+        "tr": "Yakın çekim büyüteçli mücevher galerisi (temsilî görseller).",
+        "en": "Close-up jewellery gallery with a loupe (representative images).",
+        "ar": "معرض مجوهرات بعدسة مكبرة (صور تمثيلية)."
+      },
+      "path": "galeri",
+      "icon": "photo_library",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "3zkybm"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "37hsrhew8y",
+      "name": {
+        "tr": "Randevu",
+        "en": "Appointment",
+        "ar": "حجز موعد"
+      },
+      "description": {
+        "tr": "Nişantaşı özel salonu için randevu formu: hizmet, tarih, saat; WhatsApp ile aynı gün teyit.",
+        "en": "Appointment form for the Nisantasi private salon: service, date and time; confirmed the same day via WhatsApp.",
+        "ar": "نموذج حجز موعد في صالون نيشانتاشي الخاص: الخدمة والتاريخ والساعة؛ مع تأكيد في اليوم نفسه عبر واتساب."
+      },
+      "path": "randevu",
+      "icon": "event",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "sm1i5l"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "name": {
+        "tr": "İletişim",
+        "en": "Contact",
+        "ar": "اتصل بنا"
+      },
+      "status": "play",
+      "id": "iletisim",
+      "path": "iletisim",
+      "category": "",
+      "url": "",
+      "index": 5,
+      "icon": "call",
+      "desing": {
+        "header": [],
+        "body": [
+          "vahosm"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Nişantaşı salonunun adresi, randevu hattı ve çalışma saatleri.",
+        "en": "Address, appointment line and opening hours of the Nisantasi salon.",
+        "ar": "عنوان صالون نيشانتاشي وخط المواعيد وساعات العمل."
+      }
+    }
+  ],
+  "desc": []
+}

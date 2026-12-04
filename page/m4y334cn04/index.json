@@ -1,0 +1,40 @@
+{
+  "id": "m4y334cn04",
+  "name": {
+    "tr": "Özel Hizmetler",
+    "en": "Bespoke Services",
+    "ar": "خدمات حصرية"
+  },
+  "description": {
+    "tr": "Özel salonda birebir sunum, ısmarlama tasarım, pırlanta seçim danışmanlığı ve ömür boyu bakım.",
+    "en": "Private salon presentation, bespoke design, diamond selection advice and lifetime care.",
+    "ar": "عرض خاص في الصالون وتصميم حسب الطلب واستشارة اختيار الألماس وعناية مدى الحياة."
+  },
+  "keyword": {
+    "tr": "ısmarlama mücevher, pırlanta danışmanlığı, mücevher bakımı",
+    "en": "bespoke jewellery, diamond advice, jewellery care",
+    "ar": "مجوهرات حسب الطلب، استشارة الألماس، العناية بالمجوهرات"
+  },
+  "path": "hizmetler",
+  "icon": "room_service",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "z8jysv",
+      "sm1i5l"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Özel Hizmetler",
+    "en": "Bespoke Services",
+    "ar": "خدمات حصرية"
+  },
+  "date": "2026-12-03T14:37:06.849Z",
+  "update": "2026-12-03T21:50:58.781Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "37hsrhew8y",
+  "name": {
+    "tr": "Randevu",
+    "en": "Appointment",
+    "ar": "حجز موعد"
+  },
+  "description": {
+    "tr": "Nişantaşı özel salonu için randevu formu: hizmet, tarih, saat; WhatsApp ile aynı gün teyit.",
+    "en": "Appointment form for the Nisantasi private salon: service, date and time; confirmed the same day via WhatsApp.",
+    "ar": "نموذج حجز موعد في صالون نيشانتاشي الخاص: الخدمة والتاريخ والساعة؛ مع تأكيد في اليوم نفسه عبر واتساب."
+  },
+  "keyword": {
+    "tr": "kuyumcu randevu, özel salon, pırlanta randevusu",
+    "en": "jeweller appointment, private salon, diamond appointment",
+    "ar": "موعد صائغ، صالون خاص، موعد ألماس"
+  },
+  "path": "randevu",
+  "icon": "event",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "sm1i5l"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Randevu",
+    "en": "Appointment",
+    "ar": "حجز موعد"
+  },
+  "date": "2026-12-03T14:37:06.864Z",
+  "update": "2026-12-03T21:50:58.789Z"
+}

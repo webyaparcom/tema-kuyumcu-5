@@ -1,0 +1,47 @@
+{
+  "name": {
+    "tr": "Maison",
+    "en": "Maison",
+    "ar": "الدار"
+  },
+  "status": "play",
+  "category": "",
+  "id": "hakkimizda",
+  "url": "",
+  "path": "hakkimizda",
+  "index": 0,
+  "icon": "diamond",
+  "desing": {
+    "header": [],
+    "body": [
+      "v6h3ii",
+      "lxuw99"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Maison Elif: Nişantaşı'nda sınırlı üretim yüksek mücevher atölyesi ve «Gece Işığı» koleksiyonunun hikâyesi (kurgusal).",
+    "en": "Maison Elif: a limited high-jewellery atelier in Nisantasi and the story of the Nocturne collection (fictional).",
+    "ar": "Maison Elif: مشغل مجوهرات راقية بإنتاج محدود في نيشانتاشي وقصة مجموعة ضوء الليل (افتراضي)."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Maison",
+    "en": "Maison",
+    "ar": "الدار"
+  },
+  "keyword": {
+    "tr": "yüksek mücevher, Nişantaşı kuyumcu, ısmarlama mücevher",
+    "en": "high jewellery, Nisantasi jeweller, bespoke jewellery",
+    "ar": "مجوهرات راقية، صائغ نيشانتاشي، مجوهرات حسب الطلب"
+  },
+  "text": {},
+  "update": "2026-12-03T21:50:58.773Z",
+  "date": "2026-10-30"
+}
